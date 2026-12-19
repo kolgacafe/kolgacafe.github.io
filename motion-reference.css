@@ -1,0 +1,67 @@
+/* Reference-derived interaction timing; Madie 500/1100 ms; TAB's scroll response is documented separately. */
+:root {
+  --ref-ease: cubic-bezier(.2,.7,.3,1);
+  --ref-menu-ease: cubic-bezier(.83,0,.17,1);
+  --ref-control: 500ms;
+  --ref-menu: 1100ms;
+  --ref-accordion: 650ms;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(a[href],button,summary,input:not([type=hidden]),select,textarea,[role=button],[role=link],[tabindex]:not([tabindex="-1"]),label:has(input),[contenteditable=true]) {
+    transition-property: transform, translate, scale, opacity, color, background-color, border-color, box-shadow, outline-color, text-decoration-color;
+    transition-duration: var(--ref-control);
+    transition-timing-function: var(--ref-ease);
+  }
+  :is(a[href],button,summary,label:has(input)):active {
+    transition-duration: 140ms;
+  }
+  .burger svg path {
+    transition: transform var(--ref-menu) var(--ref-menu-ease), opacity 700ms var(--ref-ease);
+  }
+  .cat summary i { transition: rotate 500ms var(--ref-ease); }
+  .drawer { transform-origin: top center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(a[href],button,summary,input,select,textarea,[role=button],[role=link],label:has(input)) {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+  }
+}
+
+/* Accordion: the same grid reveal and content timing as Kolga Public Clean. */
+.cat-reveal{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--ref-accordion) cubic-bezier(.65,0,.35,1)}
+.cat-reveal>div{min-height:0;overflow:hidden;opacity:0;transform:translateY(8px);transition:opacity 500ms var(--ref-ease),transform 500ms var(--ref-ease)}
+.cat[data-expanded="true"] .cat-reveal{grid-template-rows:1fr}
+.cat[data-expanded="true"] .cat-reveal>div{opacity:1;transform:none;transition-delay:120ms}
+@media (prefers-reduced-motion: reduce) {
+  .cat-reveal, .cat-reveal>div { transition: none !important; }
+}
+
+/* Arrow controls only: Public Clean hover, press and return. */
+.pill:has(.pill-arrow){position:relative;isolation:isolate;overflow:hidden;transform:translate(var(--magnet-x,0px),var(--magnet-y,0px))}
+.pill:has(.pill-arrow)::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(105deg,transparent 20%,#fff3be 50%,transparent 80%);background-size:240% 100%;background-position:120% 0;opacity:0;transition:background-position 600ms var(--ref-ease),opacity 600ms var(--ref-ease)}
+.pill-arrow{transition:transform 600ms var(--ref-ease)}
+.bar-toggle::after{transition:rotate 500ms var(--ref-ease)}
+@media(hover:hover) and (pointer:fine){
+  .pill:has(.pill-arrow):hover{translate:none;transform:translate(var(--magnet-x,0px),calc(-3px + var(--magnet-y,0px)));box-shadow:0 10px 24px rgb(43 10 15 / .19);transition-duration:500ms}
+  .pill:has(.pill-arrow):hover::before{background-position:0 0;opacity:.8;transition-duration:500ms}
+  .pill:has(.pill-arrow):hover .pill-arrow{transform:translateX(4px);transition-duration:500ms}
+  .pill:has(.pill-arrow):active{scale:.97;transition-duration:140ms}
+  .bar-toggle:hover,.back:hover{translate:none;transform:translateY(-3px);transition-duration:500ms}
+  .back:hover{box-shadow:none}
+}
+@media(max-width:360px){.hero-act .pill-arrow{display:none}}
+@media(prefers-reduced-motion:reduce){
+  .pill:has(.pill-arrow),.pill:has(.pill-arrow):is(:hover,:active),.pill:hover .pill-arrow,.bar-toggle:hover,.back:hover{transform:none;translate:none;scale:none;transition-duration:0s!important}
+  .pill:has(.pill-arrow)::before,.pill-arrow,.bar-toggle::after{transition-duration:0s!important}
+}
+
+.hero-link,.drawer a{position:relative;text-decoration:none}
+.hero-link::after,.drawer a::after{content:"";position:absolute;inset:auto 0 7px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform var(--ref-control) var(--ref-ease)}
+.drawer a::after{inset-inline:14px}
+@media(hover:hover) and (pointer:fine){
+  .hero-link:hover::after,.drawer a:hover::after{transform:scaleX(1);transform-origin:left}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-link::after,.drawer a::after{transition-duration:0s}
+}

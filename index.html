@@ -11,13 +11,7 @@
 <link rel="alternate" hreflang="ru" href="?lang=ru">
 <link rel="alternate" hreflang="ka" href="?lang=ka">
 <link rel="alternate" hreflang="x-default" href="?lang=en">
-<meta property="og:title" content="Kolga · Café in Old Batumi">
-<meta property="og:description" content="Coffee, pastry and fairy lights in Old Batumi.">
-<meta property="og:image" content="https://kolgacafe.github.io/assets/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="icon" href="data:,">
 <link rel="preload" href="assets/locale-fonts/noto-sans-latin-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" type="image/avif" imagesrcset="assets/clone-v2/r4/hero-640.avif 640w, assets/clone-v2/r4/hero-960.avif 960w, assets/clone-v2/r4/hero-1456.avif 1456w" imagesizes="100vw" fetchpriority="high">
 <style>
@@ -53,7 +47,7 @@ h1,h2,h3{font-weight:700;text-wrap:balance;overflow-wrap:break-word}
 .kicker::before,.kicker::after{content:"";width:28px;height:1px;background:currentColor;opacity:.5}
 .pill{display:inline-flex;align-items:center;gap:12px;min-height:47px;padding:12px 28px;border-radius:999px;background:var(--butter);color:var(--wine);font:400 12.5px/1.4 var(--type-family);letter-spacing:.1em;text-transform:uppercase;border:0;cursor:pointer}
 
-
+/* 1. HERO: Madie */
 .hero{position:relative;padding:var(--inset);min-height:100svh;display:flex}
 .hero-card{position:relative;flex:1;display:flex;flex-direction:column;justify-content:space-between;border-radius:var(--r-hero);overflow:hidden;isolation:isolate;background:var(--wine);color:var(--cream);padding:24px calc(var(--x) - var(--inset)) 48px}
 .hero-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
@@ -88,7 +82,7 @@ h1,h2,h3{font-weight:700;text-wrap:balance;overflow-wrap:break-word}
 .grid4 img:first-child{grid-row:1/-1}
 @media (max-width:680px){.why h2{font-size:28px}.why-p{font-size:18px}.grid4{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto;height:auto;gap:10px;margin-top:36px}.grid4 img{aspect-ratio:3/4;height:auto;border-radius:12px}.grid4 img:first-child{grid-row:auto;grid-column:1/-1;aspect-ratio:4/5}}
 
-
+/* 3. DISHES: Dishoom */
 .dishes{position:relative;background:var(--dish-bg);color:var(--ink);padding:calc(var(--sec) + 8px) var(--x)}
 .dishes::before,.dishes::after{content:"";position:absolute;left:0;right:0;height:36px;background:var(--cream);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 36'%3E%3Cpath d='M0 0H240V14C180 14 180 34 120 34S60 14 0 14Z'/%3E%3C/svg%3E") 0 0/240px 36px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 36'%3E%3Cpath d='M0 0H240V14C180 14 180 34 120 34S60 14 0 14Z'/%3E%3C/svg%3E") 0 0/240px 36px repeat-x}
 .dishes::before{top:0}
@@ -121,7 +115,7 @@ h1,h2,h3{font-weight:700;text-wrap:balance;overflow-wrap:break-word}
   .dish:nth-child(1) .plaque{left:7%;right:7%;bottom:7%;width:auto}
 }
 
-
+/* 4. MENU: Le Petit Bleu navigation + Cafe Cecilia list */
 .menu{background:var(--paper);padding:var(--sec) var(--x);color:var(--cherry)}
 .menu-in{max-width:980px;margin:0 auto}
 .lpb{border:2px solid rgb(110 20 35 / .14);border-radius:16px;padding:8px}
@@ -146,7 +140,7 @@ h1,h2,h3{font-weight:700;text-wrap:balance;overflow-wrap:break-word}
 @media (max-width:680px){.cec{margin:4px 4px 10px;padding:30px 20px}.cec li{font-size:18px}.cat summary{font-size:20px;letter-spacing:.08em;padding:10px 14px}.lpb-bar{padding-left:12px}.lpb{padding:6px}}
 
 /* 5. ROOM: TAB horizontal pinned strip */
-.room{position:relative;height:200vh;height:200svh;background:var(--cherry)}
+.room{position:relative;height:260vh;height:260svh;background:var(--cherry)}
 .room-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:clip}
 .room-strip{display:flex;width:300%;height:100%;will-change:transform}
 .panel{width:33.3334%;height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:4vw;padding:6vh 7vw}
@@ -178,8 +172,8 @@ h1,h2,h3{font-weight:700;text-wrap:balance;overflow-wrap:break-word}
   .panel{width:auto;height:auto;min-height:80svh}
 }
 
-
-.visit{background:#F5F0EA;color:#000}
+/* 6. FIND + BOOK: Monte */
+.monte{background:#F5F0EA;color:#000}
 .bar{background:#DDD8D2;scroll-margin-top:0}
 .bar-toggle{display:flex;align-items:center;justify-content:center;width:100%;min-height:70px;border:0;background:transparent;cursor:pointer;font:400 19px/1.2 var(--type-family);letter-spacing:.08em;text-transform:uppercase;color:var(--cherry);gap:14px}
 .bar-body{max-width:1160px;margin:0 auto;padding:8px var(--x) 40px}
@@ -205,6 +199,8 @@ h1,h2,h3{font-weight:700;text-wrap:balance;overflow-wrap:break-word}
 .thanks p{max-width:460px}
 .amps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:15px;padding:15px;margin:48px 20px var(--sec);background:#E5DCCF;border-radius:30px}
 .amps img{width:100%;height:100%;max-height:720px;min-height:420px;object-fit:cover;border-radius:22px}
+/* The original contact image is square; keep its intrinsic desktop frame with the landscape replacement. */
+@media (min-width:861px){.amps img{aspect-ratio:1 / 1}}
 .info{display:flex;flex-direction:column;justify-content:center;gap:28px;padding:36px clamp(24px,4vw,64px);background:#FBF7F0;border-radius:22px}
 .info-name{font:700 45px/1 var(--type-family);text-transform:uppercase;color:var(--cherry)}
 .info-p{font:400 24px/1.35 var(--type-family);max-width:520px}
@@ -221,7 +217,7 @@ h1,h2,h3{font-weight:700;text-wrap:balance;overflow-wrap:break-word}
 .hero-card :focus-visible,.foot :focus-visible,.room :focus-visible{outline-color:var(--butter)}
 .lpb-bar .order:focus-visible,.info-pills a:focus-visible,.go:focus-visible{outline-color:var(--cherry)}
 
-
+/* 7. FOOTER: Madie */
 .wave{display:block;width:100%;height:72px;background:#F5F0EA}
 .foot{position:relative;background:linear-gradient(rgb(99 0 30) 0%,var(--wine) 100%);color:var(--cream);padding:64px var(--x) 0;text-align:center}
 .foot h2{margin-top:26px;font:400 var(--h2)/1.1 var(--type-family);text-transform:uppercase}
@@ -412,8 +408,50 @@ html[lang="ru"] :is(.hero h1 .out,.panel h3 em,.cec-title){font-family:'Noto San
   .lpb-bar .logo svg{width:24px}
 }
 
+/* Interactive motion */
+:root{--ui-ease:cubic-bezier(.2,.7,.3,1);--ui-hover:500ms;--ui-press:140ms;--ui-fill:500ms;--drawer-ease:cubic-bezier(.83,0,.17,1)}
+:where(a[href],button,summary,.chip,.input,.date){
+  transition:translate var(--ui-hover) var(--ui-ease),scale var(--ui-hover) var(--ui-ease),
+    background-color var(--ui-fill) ease,color var(--ui-fill) ease,border-color var(--ui-fill) ease,
+    box-shadow var(--ui-hover) var(--ui-ease),text-decoration-color var(--ui-hover) ease;
+}
+.chip{transition:translate var(--ui-hover) var(--ui-ease),scale var(--ui-hover) var(--ui-ease),background-color var(--ui-fill) ease,color var(--ui-fill) ease,border-color var(--ui-fill) ease,box-shadow var(--ui-hover) var(--ui-ease)}
+.langs.is-ready::before{transition:transform 420ms var(--ui-ease)}
+.lang{position:relative}
+.lang[aria-current="page"]{transition-delay:65ms}
+.burger svg path{transform-origin:12px 12px;transition:transform 320ms var(--ui-ease),opacity 220ms ease}
+.burger[aria-expanded="true"] path:first-child{transform:rotate(45deg) translateY(6px)}
+.burger[aria-expanded="true"] path:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] path:last-child{transform:rotate(-45deg) translateY(-6px)}
+.drawer:not([hidden]):not([inert]) a{transition:opacity 700ms var(--ui-ease),translate 700ms var(--ui-ease),background-color 500ms var(--ui-ease),color 500ms var(--ui-ease)}
+.drawer:not([hidden]):not([inert]) a:nth-child(2){animation-delay:45ms}
+.drawer:not([hidden]):not([inert]) a:nth-child(3){animation-delay:90ms}
+@keyframes drawer-link-in{from{opacity:0;translate:0 -6px}}
+.cat summary i{transition:rotate 500ms var(--ui-ease);transform:none}
+.cat[open] summary i{transform:none}
+.cat summary[aria-expanded="true"] i{rotate:45deg}
+.bar-toggle::after{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 1.5px 1.5px 0;rotate:45deg;transition:rotate 320ms var(--ui-ease)}
+.bar-toggle[aria-expanded="true"]::after{rotate:225deg}
+.input:focus-visible,.date:focus-visible{box-shadow:0 0 0 3px rgb(110 20 35 / .14)}
+@media (hover:hover) and (pointer:fine){
+  :where(a[href],button,summary,.chip:not(:has(input:disabled))):hover{translate:0 -2px}
+  :where(.pill,.order,.info-pills a,.go,.back):hover{box-shadow:0 5px 14px rgb(43 10 15 / .16)}
+  .burger:hover,.lang:not([aria-current="page"]):hover{background-color:rgb(246 239 230 / .18)}
+  .chip:not(:has(input:checked,input:disabled)):hover,.bar-toggle:hover{background-color:rgb(110 20 35 / .08)}
+  .hero-link:hover{text-decoration-color:var(--butter)}
+}
+:where(a[href],button,summary,.chip:not(:has(input:disabled))):active{
+  translate:0 0;scale:.97;transition-duration:var(--ui-press);
+}
+@media (prefers-reduced-motion:reduce){
+  :where(a[href],button,summary,.input,.date),.chip,.cat summary i,.burger svg,.burger svg path,.bar-toggle::after,.langs.is-ready::before{transition:none}
+  :where(a[href],button,summary,.chip):is(:hover,:active){translate:none;scale:none}
+  .drawer:not([hidden]):not([inert]) a{animation:none}
+}
 </style>
-<link rel="stylesheet" href="motion.css">
+
+<!-- Shared reference motion contract -->
+<link rel="stylesheet" href="motion-reference.css">
 </head>
 <body>
 <header class="hero" id="top">
@@ -424,9 +462,9 @@ html[lang="ru"] :is(.hero h1 .out,.panel h3 em,.cec-title){font-family:'Noto San
       <button class="burger" aria-expanded="false" aria-controls="drawer" data-aria="menu_open_aria"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg></button>
       <a class="logo" href="#top"><span data-mark></span><span data-t="brand"></span></a>
       <nav class="langs" data-aria="language_label" aria-label="Language">
-        <a class="lang" href="?lang=en" hreflang="en" lang="en" aria-label="EN · English">EN</a>
-        <a class="lang" href="?lang=ru" hreflang="ru" lang="ru" aria-label="RU · Русский">RU</a>
-        <a class="lang" href="?lang=ka" hreflang="ka" lang="ka" aria-label="KA · ქართული">KA</a>
+        <a class="lang" href="?lang=en" hreflang="en" lang="en" aria-label="English">EN</a>
+        <a class="lang" href="?lang=ru" hreflang="ru" lang="ru" aria-label="Русский">RU</a>
+        <a class="lang" href="?lang=ka" hreflang="ka" lang="ka" aria-label="ქართული">KA</a>
       </nav>
       <a class="pill pill-top" href="#book" data-book data-t="cta"></a>
     </div>
@@ -445,14 +483,14 @@ html[lang="ru"] :is(.hero h1 .out,.panel h3 em,.cec-title){font-family:'Noto San
 <section class="gal" id="gallery">
   <h2 class="gal-h"><b data-t="why_h">A warm place for winter</b> <span data-t="gallery_intro">Come in and take your time.</span></h2>
   <ul class="mosaic">
-    <li class="g g-cups"><picture><source type="image/avif" srcset="assets/clone-v2/r4/cups-400.avif 400w, assets/clone-v2/r4/cups-720.avif 720w, assets/clone-v2/r4/cups-1000.avif 1000w" sizes="(max-width:680px) calc(100vw - 32px), 560px"><source type="image/webp" srcset="assets/clone-v2/r4/cups-400.webp 400w, assets/clone-v2/r4/cups-720.webp 720w, assets/clone-v2/r4/cups-1000.webp 1000w" sizes="(max-width:680px) calc(100vw - 32px), 560px"><img src="assets/clone-v2/why-1-f.jpg" width="1000" height="1000" decoding="async" alt="Two festive cups of coffee held up by the tree" data-alt="alt_cups" loading="lazy" style="object-position:50% 30%"></picture></li>
-<li class="g g-cake"><picture><source type="image/avif" srcset="assets/clone-v2/r4/cake-400.avif 400w, assets/clone-v2/r4/cake-720.avif 720w, assets/clone-v2/r4/cake-800.avif 800w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/cake-400.webp 400w, assets/clone-v2/r4/cake-720.webp 720w, assets/clone-v2/r4/cake-800.webp 800w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/dish-2-f.jpg" width="800" height="1200" decoding="async" alt="A cake with cherries on top" data-alt="alt_cake" loading="lazy" style="object-position:50% 72%"></picture><div class="plaque"><h3 data-t="dish_2_t">Cherry cake</h3></div></li>
-<li class="g g-choco"><picture><source type="image/avif" srcset="assets/clone-v2/r4/choco-400.avif 400w, assets/clone-v2/r4/choco-720.avif 720w, assets/clone-v2/r4/choco-800.avif 800w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/choco-400.webp 400w, assets/clone-v2/r4/choco-720.webp 720w, assets/clone-v2/r4/choco-800.webp 800w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/dish-5-f.jpg" width="800" height="1400" decoding="async" alt="A mug of hot chocolate with marshmallows" data-alt="alt_choco" loading="lazy" style="object-position:50% 68%"></picture><div class="plaque"><h3 data-t="dish_5_t">Hot chocolate</h3></div></li>
-<li class="g g-bun"><picture><source type="image/avif" srcset="assets/clone-v2/r4/bun-400.avif 400w, assets/clone-v2/r4/bun-720.avif 720w, assets/clone-v2/r4/bun-800.avif 800w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/bun-400.webp 400w, assets/clone-v2/r4/bun-720.webp 720w, assets/clone-v2/r4/bun-800.webp 800w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/dish-4-f.jpg" width="800" height="1422" decoding="async" alt="A cherry pastry on a plate" data-alt="alt_bun" loading="lazy" style="object-position:50% 46%"></picture><div class="plaque"><h3 data-t="dish_4_t">Cherry bun</h3></div></li>
-<li class="g g-latte"><picture><source type="image/avif" srcset="assets/clone-v2/r4/latte-400.avif 400w, assets/clone-v2/r4/latte-720.avif 720w, assets/clone-v2/r4/latte-736.avif 736w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/latte-400.webp 400w, assets/clone-v2/r4/latte-720.webp 720w, assets/clone-v2/r4/latte-736.webp 736w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/dish-6.jpg" width="736" height="1308" decoding="async" alt="A latte with a Christmas tree in the foam" data-alt="alt_latte" loading="lazy" style="object-position:50% 72%"></picture><div class="plaque"><h3 data-t="dish_6_t">Christmas latte</h3></div></li>
-<li class="g g-gozinaki"><picture><source type="image/avif" srcset="assets/clone-v2/r4/gozinaki-400.avif 400w, assets/clone-v2/r4/gozinaki-720.avif 720w, assets/clone-v2/r4/gozinaki-800.avif 800w" sizes="(max-width:680px) calc(100vw - 32px), 370px"><source type="image/webp" srcset="assets/clone-v2/r4/gozinaki-400.webp 400w, assets/clone-v2/r4/gozinaki-720.webp 720w, assets/clone-v2/r4/gozinaki-800.webp 800w" sizes="(max-width:680px) calc(100vw - 32px), 370px"><img src="assets/clone-v2/dish-3.jpg" width="800" height="800" decoding="async" alt="Gozinaki, walnuts set in honey" data-alt="alt_gozinaki" loading="lazy" style="object-position:50% 50%"></picture><div class="plaque"><h3 data-t="dish_3_t">Gozinaki</h3></div></li>
-<li class="g g-reindeer"><picture><source type="image/avif" srcset="assets/clone-v2/r4/reindeer-400.avif 400w, assets/clone-v2/r4/reindeer-640.avif 640w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/reindeer-400.webp 400w, assets/clone-v2/r4/reindeer-640.webp 640w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/why-3.jpg" width="640" height="960" decoding="async" alt="Croissants decorated as reindeer" data-alt="alt_reindeer" loading="lazy" style="object-position:50% 80%"></picture><div class="plaque"><h3 data-t="dish_reindeer">Reindeer croissants</h3></div></li>
-<li class="g g-mugs"><picture><source type="image/avif" srcset="assets/clone-v2/r4/mugs-400.avif 400w, assets/clone-v2/r4/mugs-700.avif 700w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/mugs-400.webp 400w, assets/clone-v2/r4/mugs-700.webp 700w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/why-2-f.jpg" width="700" height="1050" decoding="async" alt="Mugs of cocoa held together by a fireplace" data-alt="alt_mugs" loading="lazy" style="object-position:50% 82%"></picture></li>
+    <li class="g g-cups"><picture><source type="image/avif" srcset="assets/final-selected/cups-400.avif 400w, assets/final-selected/cups-720.avif 720w, assets/final-selected/cups-1000.avif 1000w" sizes="(max-width:680px) calc(100vw - 32px), 560px"><source type="image/webp" srcset="assets/final-selected/cups-400.webp 400w, assets/final-selected/cups-720.webp 720w, assets/final-selected/cups-1000.webp 1000w" sizes="(max-width:680px) calc(100vw - 32px), 560px"><img src="assets/final-selected/cups-1000.webp" width="1000" height="1000" decoding="async" alt="Two festive cups of coffee held up by the tree" data-alt="alt_cups" loading="lazy" style="object-position:50% 30%"></picture></li>
+<li class="g g-cake"><picture><source type="image/avif" srcset="assets/final-selected/cake-400.avif 400w, assets/final-selected/cake-720.avif 720w, assets/final-selected/cake-800.avif 800w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/final-selected/cake-400.webp 400w, assets/final-selected/cake-720.webp 720w, assets/final-selected/cake-800.webp 800w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/final-selected/cake-800.webp" width="800" height="1200" decoding="async" alt="A cake with cherries on top" data-alt="alt_cake" loading="lazy" style="object-position:50% 72%"></picture><div class="plaque"><h3 data-t="dish_2_t">Cherry cake</h3></div></li>
+<li class="g g-choco"><picture><source type="image/avif" srcset="assets/final-selected/choco-400.avif 400w, assets/final-selected/choco-720.avif 720w, assets/final-selected/choco-800.avif 800w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/final-selected/choco-400.webp 400w, assets/final-selected/choco-720.webp 720w, assets/final-selected/choco-800.webp 800w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/final-selected/choco-800.webp" width="800" height="1400" decoding="async" alt="A mug of hot chocolate with marshmallows" data-alt="alt_choco" loading="lazy" style="object-position:50% 68%"></picture><div class="plaque"><h3 data-t="dish_5_t">Hot chocolate</h3></div></li>
+<li class="g g-bun"><picture><source type="image/avif" srcset="assets/final-selected/bun-400.avif 400w, assets/final-selected/bun-720.avif 720w, assets/final-selected/bun-800.avif 800w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/final-selected/bun-400.webp 400w, assets/final-selected/bun-720.webp 720w, assets/final-selected/bun-800.webp 800w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/final-selected/bun-800.webp" width="800" height="1422" decoding="async" alt="A cherry pastry on a plate" data-alt="alt_bun" loading="lazy" style="object-position:50% 46%"></picture><div class="plaque"><h3 data-t="dish_4_t">Cherry bun</h3></div></li>
+<li class="g g-latte"><picture><source type="image/avif" srcset="assets/final-selected/latte-400.avif 400w, assets/final-selected/latte-720.avif 720w, assets/final-selected/latte-736.avif 736w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/final-selected/latte-400.webp 400w, assets/final-selected/latte-720.webp 720w, assets/final-selected/latte-736.webp 736w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/final-selected/latte-736.webp" width="736" height="1308" decoding="async" alt="A latte with a Christmas tree in the foam" data-alt="alt_latte" loading="lazy" style="object-position:50% 72%"></picture><div class="plaque"><h3 data-t="dish_6_t">Christmas latte</h3></div></li>
+<li class="g g-gozinaki"><picture><source type="image/avif" srcset="assets/final-selected/gozinaki-400.avif 400w, assets/final-selected/gozinaki-720.avif 720w, assets/final-selected/gozinaki-800.avif 800w" sizes="(max-width:680px) calc(100vw - 32px), 370px"><source type="image/webp" srcset="assets/final-selected/gozinaki-400.webp 400w, assets/final-selected/gozinaki-720.webp 720w, assets/final-selected/gozinaki-800.webp 800w" sizes="(max-width:680px) calc(100vw - 32px), 370px"><img src="assets/final-selected/gozinaki-800.webp" width="800" height="800" decoding="async" alt="Gozinaki, walnuts set in honey" data-alt="alt_gozinaki" loading="lazy" style="object-position:50% 50%"></picture><div class="plaque"><h3 data-t="dish_3_t">Gozinaki</h3></div></li>
+<li class="g g-reindeer"><picture><source type="image/avif" srcset="assets/final-selected/reindeer-400.avif 400w, assets/final-selected/reindeer-640.avif 640w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/final-selected/reindeer-400.webp 400w, assets/final-selected/reindeer-640.webp 640w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/final-selected/reindeer-640.webp" width="640" height="960" decoding="async" alt="Croissants decorated as reindeer" data-alt="alt_reindeer" loading="lazy" style="object-position:50% 80%"></picture><div class="plaque"><h3 data-t="dish_reindeer">Reindeer croissants</h3></div></li>
+<li class="g g-mugs"><picture><source type="image/avif" srcset="assets/final-selected/mugs-400.avif 400w, assets/final-selected/mugs-700.avif 700w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/final-selected/mugs-400.webp 400w, assets/final-selected/mugs-700.webp 700w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/final-selected/mugs-700.webp" width="700" height="1050" decoding="async" alt="Mugs of cocoa held together by a fireplace" data-alt="alt_mugs" loading="lazy" style="object-position:50% 82%"></picture></li>
   </ul>
 </section>
 
@@ -470,10 +508,10 @@ html[lang="ru"] :is(.hero h1 .out,.panel h3 em,.cec-title){font-family:'Noto San
   <div class="room-pin"><div class="room-strip" id="strip"></div></div>
 </section>
 
-<section class="visit" id="find">
+<section class="monte" id="find">
   <div class="bar" id="book">
     <button class="bar-toggle" aria-expanded="true" aria-controls="bar-body"><span data-t="book_bar"></span></button>
-    <div class="bar-body" id="bar-body"><div class="booking-stage">
+    <div class="bar-body" id="bar-body">
       <form class="step" data-step="1" novalidate>
         <fieldset class="f"><legend data-t="label_date"></legend>
           <div class="chips">
@@ -484,12 +522,7 @@ html[lang="ru"] :is(.hero h1 .out,.panel h3 em,.cec-title){font-family:'Noto San
           <input class="date" type="date" hidden data-aria="chip_pick">
         </fieldset>
         <fieldset class="f"><legend data-t="label_time"></legend><div class="chips" id="times"></div></fieldset>
-        <fieldset class="f"><legend data-t="label_guests"></legend><div class="guest-stepper" role="group" data-aria="stepper_label">
-          <button type="button" data-guest="-1" aria-label="−">−</button>
-          <output id="guest-count" aria-live="polite">2</output>
-          <button type="button" data-guest="1" aria-label="+">+</button>
-          <input type="hidden" name="guests" value="2">
-        </div></fieldset>
+        <fieldset class="f"><legend data-t="label_guests"></legend><div class="chips" id="guests"></div></fieldset>
         <button class="go" data-t="form_continue"></button>
         <p class="err" role="alert" hidden data-t="error_time"></p>
       </form>
@@ -500,11 +533,11 @@ html[lang="ru"] :is(.hero h1 .out,.panel h3 em,.cec-title){font-family:'Noto San
         <button class="go" data-t="submit"></button>
         <p class="err" role="alert" hidden></p>
       </form>
-      <div class="thanks" role="status" tabindex="-1" hidden><svg class="thanks-check" viewBox="0 0 32 32" aria-hidden="true"><path d="m6 16 7 7L27 9" pathLength="1"/></svg><h3 data-t="thanks_h"></h3><p data-t="thanks_line"></p><button class="go" type="button" data-again data-t="thanks_again"></button></div>
-    </div></div>
+      <div class="thanks" role="status" tabindex="-1" hidden><h3 data-t="thanks_h"></h3><p data-t="thanks_line"></p><button class="go" type="button" data-again data-t="thanks_again"></button></div>
+    </div>
   </div>
   <div class="amps">
-    <picture><source type="image/avif" srcset="assets/clone-v2/r4/find-400.avif 400w, assets/clone-v2/r4/find-720.avif 720w, assets/clone-v2/r4/find-1000.avif 1000w" sizes="(max-width:860px) calc(100vw - 32px), 680px"><source type="image/webp" srcset="assets/clone-v2/r4/find-400.webp 400w, assets/clone-v2/r4/find-720.webp 720w, assets/clone-v2/r4/find-1000.webp 1000w" sizes="(max-width:860px) calc(100vw - 32px), 680px"><img src="assets/clone-v2/extra-1.jpg" width="1000" height="1000" decoding="async" data-ph-id="find" alt="Star-shaped lights in a café window" data-alt="alt_hero" loading="lazy"></picture>
+    <picture><source type="image/avif" srcset="assets/final-selected/find-400.avif 400w, assets/final-selected/find-720.avif 720w, assets/final-selected/find-1000.avif 1000w" sizes="(max-width:860px) calc(100vw - 32px), 680px"><source type="image/webp" srcset="assets/final-selected/find-400.webp 400w, assets/final-selected/find-720.webp 720w, assets/final-selected/find-1000.webp 1000w" sizes="(max-width:860px) calc(100vw - 32px), 680px"><img src="assets/final-selected/find-1000.webp" width="1000" height="1000" decoding="async" data-ph-id="find" alt="Star-shaped lights in a café window" data-alt="alt_hero" loading="lazy"></picture>
     <div class="info">
       <h2 class="info-name" data-t="brand"></h2>
       <p class="info-p" data-t="find_p"></p>
@@ -530,498 +563,8 @@ html[lang="ru"] :is(.hero h1 .out,.panel h3 em,.cec-title){font-family:'Noto San
   </div>
 </footer>
 <script src="assets/clone/lenis.min.js"></script>
-<script id="kolga-locales" type="application/json">
-{
-  "en": {
-    "nav_menu": "Menu",
-    "nav_room": "The room",
-    "nav_find": "Find us",
-    "menu_open_aria": "Open navigation",
-    "label_date": "Date",
-    "chip_today": "Today",
-    "chip_tomorrow": "Tomorrow",
-    "chip_pick": "Pick a date",
-    "label_time": "Time",
-    "label_guests": "Guests",
-    "form_continue": "Continue",
-    "error_time": "Choose a time",
-    "back_aria": "Back",
-    "form_name": "Name",
-    "label_contact": "Phone or messenger",
-    "contact_placeholder": "Number or @username",
-    "submit": "Book a table",
-    "thanks_h": "All done",
-    "thanks_line": "Demo booking, no data is sent",
-    "thanks_again": "Start again",
-    "error_name": "Tell us your name",
-    "error_contact": "Leave a phone number or messenger",
-    "foot_hours": "Daily, 09:00–23:00",
-    "foot_addr": "39 Mazniashvili St, Old Batumi",
-    "h1_out_1": "Christmas",
-    "h1_out_2": "coffee",
-    "h1_solid": "in Old Batumi",
-    "hero_sub": "Warm lights, good coffee and fresh pastry. Book a table with us.",
-    "cta": "Book a table",
-    "hero_link": "See the menu",
-    "why_h": "A warm place for winter",
-    "why_p": "Come in, sit down and take your time.",
-    "why_btn": "See the room",
-    "dish_kicker": "Holiday favourites",
-    "dish_h": "Made for the season",
-    "dish_1_t": "Khachapuri",
-    "dish_1_s": "Cheese, butter and egg",
-    "dish_2_t": "Cherry cake",
-    "dish_2_s": "Sour cherries and cream",
-    "dish_3_t": "Gozinaki",
-    "dish_3_s": "Walnuts set in honey",
-    "dish_4_t": "Cherry bun",
-    "dish_4_s": "Soft bun, cherry filling",
-    "dish_5_t": "Hot chocolate",
-    "dish_5_s": "Dark chocolate and cream",
-    "dish_6_t": "Christmas latte",
-    "dish_6_s": "Cinnamon, clove and orange",
-    "menu_h": "Menu",
-    "cat_1": "Coffee",
-    "cat_1_item_1": "Espresso",
-    "cat_1_item_1_desc": "Short, strong and dark",
-    "cat_1_item_2": "Turkish coffee",
-    "cat_1_item_2_desc": "Brewed slowly in a cezve",
-    "cat_1_item_3": "Americano",
-    "cat_1_item_3_desc": "Espresso with hot water",
-    "cat_1_item_4": "Cappuccino",
-    "cat_1_item_4_desc": "Espresso, milk and thick foam",
-    "cat_1_item_5": "Flat white",
-    "cat_1_item_5_desc": "Double espresso, silky milk",
-    "cat_1_item_6": "Latte",
-    "cat_1_item_6_desc": "Espresso with lots of milk",
-    "cat_1_item_7": "Raf",
-    "cat_1_item_7_desc": "Espresso, cream and vanilla",
-    "cat_2": "Winter drinks",
-    "cat_2_item_1": "Hot chocolate",
-    "cat_2_item_1_desc": "Dark chocolate with whipped cream",
-    "cat_2_item_2": "Christmas latte",
-    "cat_2_item_2_desc": "Cinnamon, clove and orange peel",
-    "cat_2_item_3": "Cherry mulled juice",
-    "cat_2_item_3_desc": "Hot cherry juice with spices",
-    "cat_2_item_4": "Mountain herb tea",
-    "cat_2_item_4_desc": "Thyme, mint and wild herbs",
-    "cat_2_item_5": "Sea buckthorn tea",
-    "cat_2_item_5_desc": "Sea buckthorn, ginger and honey",
-    "cat_2_item_6": "Orange cinnamon tea",
-    "cat_2_item_6_desc": "Black tea, orange, cinnamon",
-    "cat_2_item_7": "Tangerine lemonade",
-    "cat_2_item_7_desc": "Batumi tangerines, lemon and soda",
-    "cat_3": "Breakfast",
-    "cat_3_item_1": "Syrniki",
-    "cat_3_item_1_desc": "Cottage cheese pancakes, cherry jam",
-    "cat_3_item_2": "Oatmeal with baked apple",
-    "cat_3_item_2_desc": "Oats, apple, cinnamon and walnuts",
-    "cat_3_item_3": "Fried eggs with sulguni",
-    "cat_3_item_3_desc": "Two eggs, melted sulguni, bread",
-    "cat_3_item_4": "Pancakes with berries",
-    "cat_3_item_4_desc": "Three pancakes, berries and honey",
-    "cat_3_item_5": "Granola and matsoni",
-    "cat_3_item_5_desc": "Georgian yoghurt, granola and fruit",
-    "cat_3_item_6": "Avocado toast",
-    "cat_3_item_6_desc": "Sourdough, avocado and soft egg",
-    "cat_3_item_7": "Kolga breakfast plate",
-    "cat_3_item_7_desc": "Eggs, sulguni, vegetables and bread",
-    "cat_4": "Savoury",
-    "cat_4_item_1": "Adjarian khachapuri",
-    "cat_4_item_1_desc": "Cheese boat with egg, butter",
-    "cat_4_item_2": "Imeretian khachapuri",
-    "cat_4_item_2_desc": "Round bread filled with cheese",
-    "cat_4_item_3": "Lobiani",
-    "cat_4_item_3_desc": "Flatbread filled with spiced beans",
-    "cat_4_item_4": "Chikhirtma soup",
-    "cat_4_item_4_desc": "Chicken soup with egg, lemon",
-    "cat_4_item_5": "Mushroom ketsi",
-    "cat_4_item_5_desc": "Baked mushrooms with melted sulguni",
-    "cat_4_item_6": "Chicken sandwich",
-    "cat_4_item_6_desc": "Roast chicken, herbs, walnut sauce",
-    "cat_4_item_7": "Beetroot and walnut salad",
-    "cat_4_item_7_desc": "Beetroot, walnuts, garlic and herbs",
-    "cat_5": "Sweet",
-    "cat_5_item_1": "Cherry cake",
-    "cat_5_item_1_desc": "Sour cherries and light cream",
-    "cat_5_item_2": "Gozinaki",
-    "cat_5_item_2_desc": "Walnuts in honey, for New Year",
-    "cat_5_item_3": "Cherry bun",
-    "cat_5_item_3_desc": "Soft bun with cherry filling",
-    "cat_5_item_4": "Napoleon",
-    "cat_5_item_4_desc": "Thin pastry layers with custard",
-    "cat_5_item_5": "Honey cake",
-    "cat_5_item_5_desc": "Honey layers with sour cream",
-    "cat_5_item_6": "Almond croissant",
-    "cat_5_item_6_desc": "Butter croissant with almond cream",
-    "cat_5_item_7": "Baklava",
-    "cat_5_item_7_desc": "Thin pastry, walnuts and syrup",
-    "room_1_a": "The",
-    "room_1_b": "window",
-    "room_1_p": "A quiet table with a view outside.",
-    "room_2_a": "The",
-    "room_2_b": "counter",
-    "room_2_p": "Watch us make your coffee.",
-    "room_3_a": "The",
-    "room_3_b": "big room",
-    "room_3_p": "Long tables for friends and family.",
-    "book_bar": "Book a table",
-    "find_p": "You’ll find us on Mazniashvili Street in Old Batumi. Book a table and come warm up.",
-    "pill_book": "Book a table",
-    "pill_menu": "Menu",
-    "row_hours": "Hours",
-    "row_address": "Address",
-    "row_social": "Instagram",
-    "foot_kicker": "This New Year",
-    "foot_out": "See you",
-    "foot_it": "at Kolga",
-    "foot_cta": "Book a table",
-    "alt_cake": "A cake with cherries on top",
-    "alt_bun": "A cherry pastry on a plate",
-    "alt_latte": "A latte with a Christmas tree in the foam",
-    "alt_choco": "A mug of hot chocolate with marshmallows",
-    "alt_reindeer": "Croissants decorated as reindeer",
-    "alt_gozinaki": "Gozinaki, walnuts set in honey",
-    "alt_mugs": "Mugs of cocoa held together by a fireplace",
-    "alt_hero": "Star-shaped lights in a café window",
-    "alt_cups": "Two festive cups of coffee held up by the tree",
-    "brand": "Kolga",
-    "page_title": "Kolga · Café in Old Batumi",
-    "page_description": "Coffee, pastry and fairy lights in Old Batumi.",
-    "language_label": "Language",
-    "gallery_intro": "Come in and take your time.",
-    "dish_reindeer": "Reindeer croissants",
-    "footer_credit": "Concept project · design by Denys Pukach",
-    "stepper_label": "Guests"
-  },
-  "ru": {
-    "nav_menu": "Меню",
-    "nav_room": "Зал",
-    "nav_find": "Как нас найти",
-    "menu_open_aria": "Открыть меню сайта",
-    "label_date": "Дата",
-    "chip_today": "Сегодня",
-    "chip_tomorrow": "Завтра",
-    "chip_pick": "Выбрать дату",
-    "label_time": "Время",
-    "label_guests": "Гости",
-    "form_continue": "Продолжить",
-    "error_time": "Выберите время",
-    "back_aria": "Назад",
-    "form_name": "Имя",
-    "label_contact": "Телефон или мессенджер",
-    "contact_placeholder": "Номер или @имя",
-    "submit": "Забронировать столик",
-    "thanks_h": "Готово",
-    "thanks_line": "Демонстрация бронирования. Данные не отправляются.",
-    "thanks_again": "Начать заново",
-    "error_name": "Введите имя",
-    "error_contact": "Укажите телефон или имя в мессенджере",
-    "foot_hours": "Ежедневно, 09:00–23:00",
-    "foot_addr": "Ул. Мазниашвили, 39, Старый Батуми",
-    "h1_out_1": "Рождественский",
-    "h1_out_2": "кофе",
-    "h1_solid": "в Старом Батуми",
-    "hero_sub": "Тёплый свет, хороший кофе и свежая выпечка. Забронируйте столик.",
-    "cta": "Забронировать столик",
-    "hero_link": "Посмотреть меню",
-    "why_h": "Тепло среди зимы",
-    "why_p": "Заходите, здесь можно никуда не спешить.",
-    "why_btn": "Посмотреть зал",
-    "dish_kicker": "Праздничное меню",
-    "dish_h": "Вкусы зимы",
-    "dish_1_t": "Хачапури",
-    "dish_1_s": "Сыр, масло и яйцо",
-    "dish_2_t": "Вишнёвый торт",
-    "dish_2_s": "Вишня и крем",
-    "dish_3_t": "Гозинаки",
-    "dish_3_s": "Грецкие орехи в мёде",
-    "dish_4_t": "Булочка с вишней",
-    "dish_4_s": "Мягкая булочка с вишнёвой начинкой",
-    "dish_5_t": "Горячий шоколад",
-    "dish_5_s": "Тёмный шоколад и сливки",
-    "dish_6_t": "Рождественский латте",
-    "dish_6_s": "Корица, гвоздика и апельсин",
-    "menu_h": "Меню",
-    "cat_1": "Кофе",
-    "cat_1_item_1": "Эспрессо",
-    "cat_1_item_1_desc": "Крепкий кофе в маленькой чашке",
-    "cat_1_item_2": "Кофе по-турецки",
-    "cat_1_item_2_desc": "Готовим на медленном огне в турке",
-    "cat_1_item_3": "Американо",
-    "cat_1_item_3_desc": "Эспрессо с горячей водой",
-    "cat_1_item_4": "Капучино",
-    "cat_1_item_4_desc": "Эспрессо, молоко и густая пенка",
-    "cat_1_item_5": "Флэт уайт",
-    "cat_1_item_5_desc": "Двойной эспрессо с нежной молочной пенкой",
-    "cat_1_item_6": "Латте",
-    "cat_1_item_6_desc": "Эспрессо с большой порцией молока",
-    "cat_1_item_7": "Раф",
-    "cat_1_item_7_desc": "Эспрессо, сливки и ваниль",
-    "cat_2": "Зимние напитки",
-    "cat_2_item_1": "Горячий шоколад",
-    "cat_2_item_1_desc": "Тёмный шоколад со взбитыми сливками",
-    "cat_2_item_2": "Рождественский латте",
-    "cat_2_item_2_desc": "Корица, гвоздика и апельсиновая цедра",
-    "cat_2_item_3": "Горячая вишня",
-    "cat_2_item_3_desc": "Горячий вишнёвый сок с пряностями",
-    "cat_2_item_4": "Чай из горных трав",
-    "cat_2_item_4_desc": "Чабрец, мята и дикорастущие травы",
-    "cat_2_item_5": "Облепиховый чай",
-    "cat_2_item_5_desc": "Облепиха, имбирь и мёд",
-    "cat_2_item_6": "Чай с апельсином и корицей",
-    "cat_2_item_6_desc": "Чёрный чай с апельсином и корицей",
-    "cat_2_item_7": "Мандариновый лимонад",
-    "cat_2_item_7_desc": "Батумские мандарины, лимон и газированная вода",
-    "cat_3": "Завтраки",
-    "cat_3_item_1": "Сырники",
-    "cat_3_item_1_desc": "Сырники из творога с вишнёвым вареньем",
-    "cat_3_item_2": "Овсянка с печёным яблоком",
-    "cat_3_item_2_desc": "Овсяные хлопья, яблоко, корица и грецкие орехи",
-    "cat_3_item_3": "Яичница с сулугуни",
-    "cat_3_item_3_desc": "Два яйца, расплавленный сулугуни и хлеб",
-    "cat_3_item_4": "Панкейки с ягодами",
-    "cat_3_item_4_desc": "Три панкейка, ягоды и мёд",
-    "cat_3_item_5": "Гранола с мацони",
-    "cat_3_item_5_desc": "Мацони, гранола и фрукты",
-    "cat_3_item_6": "Тост с авокадо",
-    "cat_3_item_6_desc": "Хлеб на закваске, авокадо и яйцо с мягким желтком",
-    "cat_3_item_7": "Завтрак Kolga",
-    "cat_3_item_7_desc": "Яйца, сулугуни, овощи и хлеб",
-    "cat_4": "Несладкое",
-    "cat_4_item_1": "Хачапури по-аджарски",
-    "cat_4_item_1_desc": "Лодочка с сыром, яйцом и маслом",
-    "cat_4_item_2": "Хачапури по-имеретински",
-    "cat_4_item_2_desc": "Круглая лепёшка с сыром",
-    "cat_4_item_3": "Лобиани",
-    "cat_4_item_3_desc": "Лепёшка с пряной фасолью",
-    "cat_4_item_4": "Чихиртма",
-    "cat_4_item_4_desc": "Куриный суп с яйцом и лимоном",
-    "cat_4_item_5": "Грибы на кеци",
-    "cat_4_item_5_desc": "Запечённые грибы под сулугуни",
-    "cat_4_item_6": "Сэндвич с курицей",
-    "cat_4_item_6_desc": "Запечённая курица, зелень и ореховый соус",
-    "cat_4_item_7": "Салат со свёклой и орехами",
-    "cat_4_item_7_desc": "Свёкла, грецкие орехи, чеснок и зелень",
-    "cat_5": "Десерты",
-    "cat_5_item_1": "Вишнёвый торт",
-    "cat_5_item_1_desc": "Вишня и лёгкий крем",
-    "cat_5_item_2": "Гозинаки",
-    "cat_5_item_2_desc": "Новогоднее лакомство из орехов и мёда",
-    "cat_5_item_3": "Булочка с вишней",
-    "cat_5_item_3_desc": "Мягкая булочка с вишнёвой начинкой",
-    "cat_5_item_4": "Наполеон",
-    "cat_5_item_4_desc": "Тонкие коржи с заварным кремом",
-    "cat_5_item_5": "Медовик",
-    "cat_5_item_5_desc": "Медовые коржи со сметанным кремом",
-    "cat_5_item_6": "Миндальный круассан",
-    "cat_5_item_6_desc": "Сливочный круассан с миндальным кремом",
-    "cat_5_item_7": "Пахлава",
-    "cat_5_item_7_desc": "Тонкое тесто, грецкие орехи и сироп",
-    "room_1_a": "Столик",
-    "room_1_b": "у окна",
-    "room_1_p": "Тихое место с видом на улицу.",
-    "room_2_a": "Стойка",
-    "room_2_b": "бариста",
-    "room_2_p": "Посмотрите, как мы готовим ваш кофе.",
-    "room_3_a": "Большой",
-    "room_3_b": "зал",
-    "room_3_p": "Длинные столы для семьи и друзей.",
-    "book_bar": "Забронировать столик",
-    "find_p": "Мы на улице Мазниашвили в Старом Батуми. Заходите согреться.",
-    "pill_book": "Забронировать столик",
-    "pill_menu": "Меню",
-    "row_hours": "Часы работы",
-    "row_address": "Адрес",
-    "row_social": "Instagram",
-    "foot_kicker": "В этот Новый год",
-    "foot_out": "До встречи",
-    "foot_it": "в Kolga",
-    "foot_cta": "Забронировать столик",
-    "alt_cake": "Торт, украшенный вишней",
-    "alt_bun": "Булочка с вишней на тарелке",
-    "alt_latte": "Латте с ёлочкой на молочной пенке",
-    "alt_choco": "Кружка горячего шоколада с маршмеллоу",
-    "alt_reindeer": "Круассаны, украшенные в виде оленей",
-    "alt_gozinaki": "Гозинаки из грецких орехов и мёда",
-    "alt_mugs": "Кружки какао у камина",
-    "alt_hero": "Гирлянда со звёздами в окне кофейни",
-    "alt_cups": "Два праздничных стаканчика с кофе у ёлки",
-    "brand": "Kolga",
-    "page_title": "Kolga · Кофейня в Старом Батуми",
-    "page_description": "Кофе, выпечка и праздничные огни в Старом Батуми.",
-    "language_label": "Язык",
-    "gallery_intro": "Заходите, здесь можно никуда не спешить.",
-    "dish_reindeer": "Круассаны-олени",
-    "footer_credit": "Concept project · design by Denys Pukach",
-    "stepper_label": "Гости"
-  },
-  "ka": {
-    "nav_menu": "მენიუ",
-    "nav_room": "დარბაზი",
-    "nav_find": "როგორ გვიპოვოთ",
-    "menu_open_aria": "საიტის მენიუს გახსნა",
-    "label_date": "თარიღი",
-    "chip_today": "დღეს",
-    "chip_tomorrow": "ხვალ",
-    "chip_pick": "თარიღის არჩევა",
-    "label_time": "დრო",
-    "label_guests": "სტუმრები",
-    "form_continue": "გაგრძელება",
-    "error_time": "აირჩიეთ დრო",
-    "back_aria": "უკან",
-    "form_name": "სახელი",
-    "label_contact": "ტელეფონი ან მესენჯერი",
-    "contact_placeholder": "ნომერი ან @სახელი",
-    "submit": "მაგიდის დაჯავშნა",
-    "thanks_h": "მზადაა",
-    "thanks_line": "დაჯავშნის დემო. მონაცემები არ იგზავნება.",
-    "thanks_again": "თავიდან დაწყება",
-    "error_name": "შეიყვანეთ სახელი",
-    "error_contact": "მიუთითეთ ნომერი ან სახელი მესენჯერში",
-    "foot_hours": "ყოველდღე, 09:00–23:00",
-    "foot_addr": "მაზნიაშვილის ქუჩა 39, ძველი ბათუმი",
-    "h1_out_1": "საშობაო",
-    "h1_out_2": "ყავა",
-    "h1_solid": "ძველ ბათუმში",
-    "hero_sub": "თბილი განათება, კარგი ყავა და ახალი ნამცხვრები. დაჯავშნეთ მაგიდა.",
-    "cta": "მაგიდის დაჯავშნა",
-    "hero_link": "მენიუს ნახვა",
-    "why_h": "თბილი კუთხე ზამთარში",
-    "why_p": "შემოდით და ცოტა ხნით შეისვენეთ.",
-    "why_btn": "დარბაზის ნახვა",
-    "dish_kicker": "სადღესასწაულო მენიუ",
-    "dish_h": "ზამთრის გემოები",
-    "dish_1_t": "ხაჭაპური",
-    "dish_1_s": "ყველი, კარაქი და კვერცხი",
-    "dish_2_t": "ალუბლის ტორტი",
-    "dish_2_s": "ალუბალი და კრემი",
-    "dish_3_t": "გოზინაყი",
-    "dish_3_s": "ნიგოზი თაფლში",
-    "dish_4_t": "ალუბლის ფუნთუშა",
-    "dish_4_s": "რბილი ფუნთუშა ალუბლის გულსართით",
-    "dish_5_t": "ცხელი შოკოლადი",
-    "dish_5_s": "შავი შოკოლადი და ნაღები",
-    "dish_6_t": "საშობაო ლატე",
-    "dish_6_s": "დარიჩინი, მიხაკი და ფორთოხალი",
-    "menu_h": "მენიუ",
-    "cat_1": "ყავა",
-    "cat_1_item_1": "ესპრესო",
-    "cat_1_item_1_desc": "მაგარი ყავა პატარა ფინჯანში",
-    "cat_1_item_2": "თურქული ყავა",
-    "cat_1_item_2_desc": "ნელ ცეცხლზე მომზადებული ყავა",
-    "cat_1_item_3": "ამერიკანო",
-    "cat_1_item_3_desc": "ესპრესო ცხელი წყლით",
-    "cat_1_item_4": "კაპუჩინო",
-    "cat_1_item_4_desc": "ესპრესო, რძე და სქელი ქაფი",
-    "cat_1_item_5": "ფლეთ უაითი",
-    "cat_1_item_5_desc": "ორმაგი ესპრესო რძის ნაზი ქაფით",
-    "cat_1_item_6": "ლატე",
-    "cat_1_item_6_desc": "ესპრესო ბევრი რძით",
-    "cat_1_item_7": "რაფი",
-    "cat_1_item_7_desc": "ესპრესო, ნაღები და ვანილი",
-    "cat_2": "ზამთრის სასმელები",
-    "cat_2_item_1": "ცხელი შოკოლადი",
-    "cat_2_item_1_desc": "შავი შოკოლადი ათქვეფილი ნაღებით",
-    "cat_2_item_2": "საშობაო ლატე",
-    "cat_2_item_2_desc": "დარიჩინი, მიხაკი და ფორთოხლის ცედრა",
-    "cat_2_item_3": "ალუბლის ცხელი წვენი",
-    "cat_2_item_3_desc": "ალუბლის წვენი სანელებლებით",
-    "cat_2_item_4": "მთის ბალახების ჩაი",
-    "cat_2_item_4_desc": "ბეგქონდარა, პიტნა და ველური ბალახები",
-    "cat_2_item_5": "ქაცვის ჩაი",
-    "cat_2_item_5_desc": "ქაცვი, კოჭა და თაფლი",
-    "cat_2_item_6": "ჩაი ფორთოხლითა და დარიჩინით",
-    "cat_2_item_6_desc": "შავი ჩაი ფორთოხლითა და დარიჩინით",
-    "cat_2_item_7": "მანდარინის ლიმონათი",
-    "cat_2_item_7_desc": "ბათუმის მანდარინი, ლიმონი და გაზიანი წყალი",
-    "cat_3": "საუზმე",
-    "cat_3_item_1": "ხაჭოს ბლინები",
-    "cat_3_item_1_desc": "ხაჭოს ბლინები ალუბლის მურაბით",
-    "cat_3_item_2": "შვრიის ფაფა გამომცხვარი ვაშლით",
-    "cat_3_item_2_desc": "შვრია, ვაშლი, დარიჩინი და ნიგოზი",
-    "cat_3_item_3": "შემწვარი კვერცხი სულგუნით",
-    "cat_3_item_3_desc": "ორი კვერცხი, გამდნარი სულგუნი და პური",
-    "cat_3_item_4": "ფენქეიქები კენკრით",
-    "cat_3_item_4_desc": "სამი ფენქეიქი, კენკრა და თაფლი",
-    "cat_3_item_5": "გრანოლა მაწვნით",
-    "cat_3_item_5_desc": "მაწონი, გრანოლა და ხილი",
-    "cat_3_item_6": "ავოკადოს ტოსტი",
-    "cat_3_item_6_desc": "ბუნებრივ საფუარზე გამომცხვარი პური, ავოკადო და თოხლო კვერცხი",
-    "cat_3_item_7": "ქოლგას საუზმე",
-    "cat_3_item_7_desc": "კვერცხი, სულგუნი, ბოსტნეული და პური",
-    "cat_4": "კერძები",
-    "cat_4_item_1": "აჭარული ხაჭაპური",
-    "cat_4_item_1_desc": "ნავის ფორმის ხაჭაპური ყველით, კვერცხითა და კარაქით",
-    "cat_4_item_2": "იმერული ხაჭაპური",
-    "cat_4_item_2_desc": "მრგვალი ხაჭაპური ყველის გულსართით",
-    "cat_4_item_3": "ლობიანი",
-    "cat_4_item_3_desc": "ლობიოს გულსართი სანელებლებით",
-    "cat_4_item_4": "ჩიხირთმა",
-    "cat_4_item_4_desc": "ქათმის წვნიანი კვერცხითა და ლიმონით",
-    "cat_4_item_5": "სოკო კეცზე",
-    "cat_4_item_5_desc": "გამომცხვარი სოკო გამდნარი სულგუნით",
-    "cat_4_item_6": "ქათმის სენდვიჩი",
-    "cat_4_item_6_desc": "შემწვარი ქათამი, მწვანილი და ნიგვზის სოუსი",
-    "cat_4_item_7": "ჭარხლის სალათი ნიგვზით",
-    "cat_4_item_7_desc": "ჭარხალი, ნიგოზი, ნიორი და მწვანილი",
-    "cat_5": "დესერტები",
-    "cat_5_item_1": "ალუბლის ტორტი",
-    "cat_5_item_1_desc": "ალუბალი და მსუბუქი კრემი",
-    "cat_5_item_2": "გოზინაყი",
-    "cat_5_item_2_desc": "საახალწლო ტკბილეული ნიგვზითა და თაფლით",
-    "cat_5_item_3": "ალუბლის ფუნთუშა",
-    "cat_5_item_3_desc": "რბილი ფუნთუშა ალუბლის გულსართით",
-    "cat_5_item_4": "ნაპოლეონი",
-    "cat_5_item_4_desc": "თხელი ფენები მოხარშული კრემით",
-    "cat_5_item_5": "თაფლის ტორტი",
-    "cat_5_item_5_desc": "თაფლის ფენები არაჟნის კრემით",
-    "cat_5_item_6": "ნუშის კრუასანი",
-    "cat_5_item_6_desc": "კარაქიანი კრუასანი ნუშის კრემით",
-    "cat_5_item_7": "ბაქლავა",
-    "cat_5_item_7_desc": "თხელი ცომი, ნიგოზი და სიროფი",
-    "room_1_a": "მაგიდა",
-    "room_1_b": "ფანჯარასთან",
-    "room_1_p": "წყნარი ადგილი ქუჩის ხედით.",
-    "room_2_a": "ყავის",
-    "room_2_b": "დახლი",
-    "room_2_p": "ნახეთ, როგორ ვამზადებთ თქვენს ყავას.",
-    "room_3_a": "დიდი",
-    "room_3_b": "დარბაზი",
-    "room_3_p": "გრძელი მაგიდები ოჯახისა და მეგობრებისთვის.",
-    "book_bar": "მაგიდის დაჯავშნა",
-    "find_p": "ძველ ბათუმში, მაზნიაშვილის ქუჩაზე ვართ. შემოდით, გათბით.",
-    "pill_book": "მაგიდის დაჯავშნა",
-    "pill_menu": "მენიუ",
-    "row_hours": "სამუშაო საათები",
-    "row_address": "მისამართი",
-    "row_social": "Instagram",
-    "foot_kicker": "ამ ახალ წელს",
-    "foot_out": "შეხვედრამდე",
-    "foot_it": "ქოლგაში",
-    "foot_cta": "მაგიდის დაჯავშნა",
-    "alt_cake": "ალუბლით მორთული ტორტი",
-    "alt_bun": "ალუბლის ფუნთუშა თეფშზე",
-    "alt_latte": "ლატე, რომლის ქაფზეც ნაძვის ხეა გამოსახული",
-    "alt_choco": "ცხელი შოკოლადის ჭიქა მარშმელოუთი",
-    "alt_reindeer": "ირმის ფორმის კრუასანები",
-    "alt_gozinaki": "ნიგვზისა და თაფლის გოზინაყი",
-    "alt_mugs": "კაკაოს ჭიქები ბუხართან",
-    "alt_hero": "კაფის ფანჯარაში ვარსკვლავის ფორმის ნათურები",
-    "alt_cups": "ორი სადღესასწაულო ყავის ჭიქა ნაძვის ხესთან",
-    "brand": "ქოლგა",
-    "page_title": "ქოლგა · კაფე ძველ ბათუმში",
-    "page_description": "ყავა, ნამცხვრები და სადღესასწაულო განათება ძველ ბათუმში.",
-    "language_label": "ენა",
-    "gallery_intro": "შემოდით და ცოტა ხნით შეისვენეთ.",
-    "dish_reindeer": "ირმის ფორმის კრუასანები",
-    "footer_credit": "Concept project · design by Denys Pukach",
-    "stepper_label": "სტუმრები"
-  }
-}
-</script>
+<script src="locales.js"></script>
 <script>
-const KOLGA_COPY = JSON.parse(document.getElementById('kolga-locales').textContent);
 const PRICES=[[7, 8, 10, 12, 13, 13, 15], [14, 16, 13, 9, 10, 9, 11], [24, 19, 21, 23, 17, 22, 32], [20, 21, 14, 18, 19, 19, 22], [16, 12, 12, 16, 14, 11, 10]];
 const MARK="<svg class=\"mk\" viewBox=\"-104 -92 208 96\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M-100.0 0.0C-100.0 -101.3 100.0 -101.3 100.0 0.0Q66.7 -22.0 33.3 0.0Q0.0 -22.0 -33.3 0.0Q-66.7 -22.0 -100.0 0.0Z\"/><path d=\"M-6 -90h12v30h-12Z\"/></svg>";
 const WINTER = true; // Winter mode: set to false after the holidays. ?winter=off previews it.
@@ -1029,9 +572,10 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const root = document.documentElement;
 
 $('#cats').innerHTML = [7,6,7,6,7].map((c, i) => { const n = i + 1; return '<details class="cat"' + (i ? '' : ' open') + '><summary><span data-t="cat_' + n + '"></span><i aria-hidden="true">+</i></summary><div class="cat-reveal"><div><div class="cec"><p class="cec-title" data-t="cat_' + n + '"></p><ul>' + Array.from({length: c}, (_, j) => '<li><b data-t="cat_' + n + '_item_' + (j+1) + '"></b><span>' + PRICES[i][j] + ' ₾</span><small data-t="cat_' + n + '_item_' + (j+1) + '_desc"></small></li>').join('') + '</ul></div></div></div></details>'; }).join('');
-const ROOM_PH = ["<picture><source type=\"image/avif\" srcset=\"assets/clone-v2/r4/room-1-500.avif 500w, assets/clone-v2/r4/room-1-720.avif 720w\" sizes=\"(max-width:760px) 70vw, 460px\"><source type=\"image/webp\" srcset=\"assets/clone-v2/r4/room-1-500.webp 500w, assets/clone-v2/r4/room-1-720.webp 720w\" sizes=\"(max-width:760px) 70vw, 460px\"><img src=\"assets/clone-v2/room-1.jpg\" width=\"720\" height=\"1110\" decoding=\"async\" alt=\"\" loading=\"lazy\" data-ph-id=\"room-1\"></picture>", "<picture><source type=\"image/avif\" srcset=\"assets/clone-v2/r4/room-2-500.avif 500w, assets/clone-v2/r4/room-2-720.avif 720w, assets/clone-v2/r4/room-2-900.avif 900w\" sizes=\"(max-width:760px) 70vw, 460px\"><source type=\"image/webp\" srcset=\"assets/clone-v2/r4/room-2-500.webp 500w, assets/clone-v2/r4/room-2-720.webp 720w, assets/clone-v2/r4/room-2-900.webp 900w\" sizes=\"(max-width:760px) 70vw, 460px\"><img src=\"assets/clone-v2/room-2-f.jpg\" width=\"900\" height=\"1600\" decoding=\"async\" alt=\"\" loading=\"lazy\" data-ph-id=\"room-2\"></picture>", "<picture><source type=\"image/avif\" srcset=\"assets/clone-v2/r4/room-3-500.avif 500w, assets/clone-v2/r4/room-3-720.avif 720w, assets/clone-v2/r4/room-3-1000.avif 1000w\" sizes=\"(max-width:760px) 70vw, 460px\"><source type=\"image/webp\" srcset=\"assets/clone-v2/r4/room-3-500.webp 500w, assets/clone-v2/r4/room-3-720.webp 720w, assets/clone-v2/r4/room-3-1000.webp 1000w\" sizes=\"(max-width:760px) 70vw, 460px\"><img src=\"assets/clone-v2/room-3.jpg\" width=\"1024\" height=\"1024\" decoding=\"async\" alt=\"\" loading=\"lazy\" data-ph-id=\"room-3\"></picture>"];
+const ROOM_PH = ["<picture><source type=\"image/avif\" srcset=\"assets/clone-v2/r4/room-1-500.avif 500w, assets/clone-v2/r4/room-1-720.avif 720w\" sizes=\"(max-width:760px) 70vw, 460px\"><source type=\"image/webp\" srcset=\"assets/clone-v2/r4/room-1-500.webp 500w, assets/clone-v2/r4/room-1-720.webp 720w\" sizes=\"(max-width:760px) 70vw, 460px\"><img src=\"assets/clone-v2/room-1.jpg\" width=\"720\" height=\"1110\" decoding=\"async\" alt=\"\" loading=\"lazy\" data-ph-id=\"room-1\"></picture>", "<picture><source type=\"image/avif\" srcset=\"assets/clone-v2/r4/room-2-500.avif 500w, assets/clone-v2/r4/room-2-720.avif 720w, assets/clone-v2/r4/room-2-900.avif 900w\" sizes=\"(max-width:760px) 70vw, 460px\"><source type=\"image/webp\" srcset=\"assets/clone-v2/r4/room-2-500.webp 500w, assets/clone-v2/r4/room-2-720.webp 720w, assets/clone-v2/r4/room-2-900.webp 900w\" sizes=\"(max-width:760px) 70vw, 460px\"><img src=\"assets/clone-v2/room-2-f.jpg\" width=\"900\" height=\"1600\" decoding=\"async\" alt=\"\" loading=\"lazy\" data-ph-id=\"room-2\"></picture>", "<picture><source type=\"image/avif\" srcset=\"assets/final-selected/room-3-500.avif 500w, assets/final-selected/room-3-720.avif 720w, assets/final-selected/room-3-1000.avif 1000w\" sizes=\"(max-width:760px) 70vw, 460px\"><source type=\"image/webp\" srcset=\"assets/final-selected/room-3-500.webp 500w, assets/final-selected/room-3-720.webp 720w, assets/final-selected/room-3-1000.webp 1000w\" sizes=\"(max-width:760px) 70vw, 460px\"><img src=\"assets/final-selected/room-3-1000.webp\" width=\"1024\" height=\"1024\" decoding=\"async\" alt=\"\" loading=\"lazy\" data-ph-id=\"room-3\"></picture>"];
 $('#strip').innerHTML = [1,2,3].map(i => '<div class="panel"><div class="panel-txt"><h3><em data-t="room_' + i + '_a"></em><span data-t="room_' + i + '_b"></span></h3><div class="panel-oval"><span data-mark></span></div><p class="panel-p" data-t="room_' + i + '_p"></p></div><div class="panel-ph">' + ROOM_PH[i-1] + '</div></div>').join('');
 $('#times').innerHTML = ['10:00','12:00','14:00','16:00','18:00','20:00'].map(t => '<label class="chip"><input type="radio" name="time" value="' + t + '"><span>' + t + '</span></label>').join('');
+$('#guests').innerHTML = ['1','2','3','4','5+'].map(g => '<label class="chip"><input type="radio" name="guests" value="' + g + '"' + (g === '2' ? ' checked' : '') + '><span>' + g + '</span></label>').join('');
 $$('[data-mark]').forEach(e => e.innerHTML = MARK);
 
 const languageNav = $('.langs');
@@ -1085,20 +629,16 @@ applyLanguage();
 requestAnimationFrame(() => requestAnimationFrame(() => languageNav.classList.add('is-ready')));
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
-const motionStyles = getComputedStyle(root);
-const token = name => parseFloat(motionStyles.getPropertyValue(name));
-const uiEase = motionStyles.getPropertyValue('--ease-soft').trim();
-const openDuration = token('--t-open');
-const stagger = token('--stagger');
+const uiEase = 'cubic-bezier(.22,1,.36,1)';
 const uiAnimations = new WeakMap();
 
-const animateUI = (element, keyframes, duration, done) => {
+const animateUI = (element, keyframes, duration, done, easing = uiEase) => {
   uiAnimations.get(element)?.cancel();
   if (calm.matches) {
     done?.();
     return;
   }
-  const animation = element.animate(keyframes, {duration, easing: uiEase});
+  const animation = element.animate(keyframes, {duration, easing});
   uiAnimations.set(element, animation);
   animation.onfinish = () => {
     uiAnimations.delete(element);
@@ -1106,35 +646,56 @@ const animateUI = (element, keyframes, duration, done) => {
   };
 };
 
-const reveal = (element, open, fromBelow = false) => {
+const reveal = (element, open, slide = false) => {
   if (open === !(element.hidden || element.inert)) return;
-  const css = getComputedStyle(element);
-  const from = element.hidden ? {opacity: 0, translate: fromBelow ? '0 10px' : '0 -12px'}
-    : {opacity: css.opacity, translate: css.translate};
+  const style = getComputedStyle(element);
+  const opacity = element.hidden ? 0 : style.opacity;
+  const paddingTop = element.hidden ? '0px' : style.paddingTop;
+  const paddingBottom = element.hidden ? '0px' : style.paddingBottom;
+  const startHeight = element.hidden ? 0 : element.getBoundingClientRect().height;
+  uiAnimations.get(element)?.cancel();
   element.hidden = false;
   element.inert = !open;
-  const to = open ? {opacity: 1, translate: '0 0'} : {opacity: 0, translate: fromBelow ? '0 10px' : '0 -12px'};
-  animateUI(element, [from, to], openDuration, () => { element.hidden = !open; });
+  const endHeight = open ? element.getBoundingClientRect().height : 0;
+  const from = {opacity};
+  const to = {opacity: open ? 1 : 0};
+  if (slide) {
+    Object.assign(from, {height: startHeight + 'px', paddingTop, paddingBottom, overflow: 'hidden'});
+    Object.assign(to, {
+      height: endHeight + 'px',
+      paddingTop: open ? getComputedStyle(element).paddingTop : '0px',
+      paddingBottom: open ? getComputedStyle(element).paddingBottom : '0px',
+      overflow: 'hidden'
+    });
+  } else {
+    from.translate = +opacity === 0 ? '0 -8px' : getComputedStyle(element).translate;
+    to.translate = open ? '0 0' : '0 -8px';
+  }
+  animateUI(element, [from, to], slide ? 650 : 500, () => { element.hidden = !open; });
 };
 
 const burger = $('.burger'), drawer = $('#drawer');
 const setDrawer = open => {
-  burger.setAttribute('aria-expanded', open);
   if (open === !(drawer.hidden || drawer.inert)) return;
+  const hidden = drawer.hidden;
+  const css = getComputedStyle(drawer);
+  const from = hidden ? {opacity: 0, clipPath: 'inset(0 0 100% 0 round 18px)', transform: 'translateY(-12px) scale(.98)'}
+    : {opacity: css.opacity, clipPath: css.clipPath === 'none' ? 'inset(0 0 0 0 round 18px)' : css.clipPath, transform: css.transform};
+  const to = open ? {opacity: 1, clipPath: 'inset(0 0 0 0 round 18px)', transform: 'translateY(0) scale(1)'}
+    : {opacity: 0, clipPath: 'inset(0 0 100% 0 round 18px)', transform: 'translateY(-12px) scale(.98)'};
   const links = $$('a', drawer);
-  const opacity = drawer.hidden ? 0 : getComputedStyle(drawer).opacity;
-  const offsets = links.map(link => ({opacity: drawer.hidden ? 0 : getComputedStyle(link).opacity,
-    translate: drawer.hidden ? '0 12px' : getComputedStyle(link).translate}));
+  const starts = links.map(link => hidden ? {opacity: 0, translate: '0 12px'} :
+    {opacity: getComputedStyle(link).opacity, translate: getComputedStyle(link).translate});
+  burger.setAttribute('aria-expanded', open);
   drawer.hidden = false;
   drawer.inert = !open;
-  animateUI(drawer, [{opacity,translate:open ? '0 -12px' : '0 0'},{opacity:open ? 1 : 0,translate:open ? '0 0' : '0 -12px'}],
-    openDuration + (open ? 0 : stagger * (links.length - 1)), () => { drawer.hidden = !open; });
+  animateUI(drawer, [from, to], 1100, () => { drawer.hidden = !open; }, 'cubic-bezier(.83,0,.17,1)');
   links.forEach((link,index) => {
     uiAnimations.get(link)?.cancel();
     if (calm.matches) return;
-    const delay = stagger * (open ? index : links.length - 1 - index);
-    const animation = link.animate([offsets[index],{opacity:open ? 1 : 0,translate:open ? '0 0' : '0 12px'}],
-      {duration:openDuration,delay,easing:uiEase,fill:'both'});
+    const delay = 70 * (open ? index : links.length - 1 - index);
+    const animation = link.animate([starts[index],{opacity:open ? 1 : 0,translate:open ? '0 0' : '0 12px'}],
+      {duration:700,delay,easing:'cubic-bezier(.2,.7,.3,1)',fill:'both'});
     uiAnimations.set(link,animation);
     animation.onfinish = () => { if (open) animation.cancel(); };
   });
@@ -1160,7 +721,7 @@ const syncScrollMotion = () => {
     lenis?.destroy();
     lenis = undefined;
   } else if (!lenis && window.Lenis) {
-    lenis = new window.Lenis({lerp: .1, anchors: true, autoRaf: true});
+    lenis = new window.Lenis({lerp: .075, anchors: true, autoRaf: true});
   }
 };
 
@@ -1181,7 +742,7 @@ const drawRoom = now => {
   frame = 0;
   const elapsed = Math.min(64, lastFrame ? now - lastFrame : 16);
   const target = roomTarget();
-  position += (target - position) * (1 - Math.exp(-elapsed / 70));
+  position += (target - position) * (1 - Math.exp(-elapsed / 180));
   if (Math.abs(target - position) <= travel * .0004) position = target;
   paintRoom();
   lastFrame = position === target ? 0 : now;
@@ -1251,10 +812,6 @@ syncRoom();
       F = Array.from({length: W < 700 ? 18 : 50}, () => ({x: Math.random() * W, y: Math.random() * H, s: 1.4 + Math.random() * 3, a: .35 + Math.random() * .55, v: 12 + Math.random() * 22, p: Math.random() * 6.28}));
     };
     const tick = now => {
-      if (prev && now - prev < 32) {
-        id = requestAnimationFrame(tick);
-        return;
-      }
       const dt = Math.min(.05, (now - (prev || now)) / 1000); prev = now;
       g.clearRect(0, 0, W, H);
       for (const f of F) {
@@ -1295,12 +852,12 @@ const setCategory = (category, open) => {
     category.open = open;
     lenis?.resize();
     if (open && summary.getBoundingClientRect().top < 0) {
-      if (lenis) lenis.scrollTo(summary, {offset: -16, duration: .5});
+      if (lenis) lenis.scrollTo(summary, {offset: -16, duration: .65});
       else summary.scrollIntoView({block: 'start'});
     }
   };
   if (calm.matches) finish();
-  else categoryTimers.set(category,setTimeout(finish,openDuration));
+  else categoryTimers.set(category,setTimeout(finish,650));
 };
 categories.forEach(category => {
   const summary = $('summary', category);
@@ -1328,41 +885,11 @@ const sync = () => {
 };
 if (now.getHours() >= 20) f1.elements.date.value = 'tomorrow';
 sync();
-const guestInput = f1.elements.guests;
-const guestCount = $('#guest-count');
-const guestButtons = $$('[data-guest]');
-const updateGuests = (count, direction = 0) => {
-  guestInput.value = count;
-  guestCount.textContent = count;
-  guestButtons[0].disabled = count <= 1;
-  guestButtons[1].disabled = count >= 8;
-  if (direction) animateUI(guestCount,[{translate:'0 ' + (direction * 13) + 'px',opacity:0},{translate:'0 0',opacity:1}],300);
-};
-guestButtons.forEach(button => button.addEventListener('click',() => {
-  const direction = Number(button.dataset.guest);
-  updateGuests(Number(guestInput.value) + direction,direction);
-}));
-updateGuests(2);
-let activeStep = f1;
 const show = el => {
-  if (el === activeStep) return;
-  const old = activeStep;
-  activeStep = el;
-  const direction = el === f1 ? -1 : 1;
-  [f1, f2, ok].forEach(x => {
-    uiAnimations.get(x)?.cancel();
-    x.hidden = x !== el && x !== old;
-    x.inert = x !== el;
-    x.classList.toggle('step-leaving',x === old);
-  });
+  [f1, f2, ok].forEach(x => x.hidden = x !== el);
   $$('.err').forEach(e => e.hidden = true);
-  animateUI(old,[{opacity:1,translate:'0 0'},{opacity:0,translate:(-direction * 28) + 'px 0'}],openDuration,() => {
-    old.hidden = true;
-    old.classList.remove('step-leaving');
-  });
-  animateUI(el,[{opacity:0,translate:(direction * 28) + 'px 0'},{opacity:1,translate:'0 0'}],openDuration);
+  animateUI(el, [{opacity: 0, translate: '0 7px'}, {opacity: 1, translate: '0 0'}], 500);
 };
-
 f1.addEventListener('change', e => { if (e.target.name === 'time') f1.querySelector('.err').hidden = true; else if (e.target.name !== 'guests') sync(); });
 f1.addEventListener('submit', e => {
   e.preventDefault(); sync();
@@ -1386,24 +913,10 @@ f2.addEventListener('submit', e => {
   // The demo has no backend and discards the viewer’s input.
   f2.reset();
   for (const field of ['name', 'contact']) f2.elements[field].removeAttribute('aria-invalid');
-  if (!calm.matches) {
-    const origin = e.submitter || $('.go', f2);
-    const r = origin.getBoundingClientRect();
-    for (const [x,y] of [[-48,-36],[-24,-54],[0,-42],[26,-58],[49,-31]]) {
-      const flake = document.createElement('span');
-      flake.className = 'booking-flake';
-      flake.setAttribute('aria-hidden','true');
-      flake.textContent = '❄';
-      flake.style.left = r.x + r.width / 2 + 'px';
-      flake.style.top = r.y + r.height / 2 + 'px';
-      document.body.append(flake);
-      animateUI(flake,[{opacity:1,transform:'translate(0,0) scale(.5)'},{opacity:0,transform:'translate(' + x + 'px,' + y + 'px) scale(1.1)'}],700,() => flake.remove());
-    }
-  }
   show(ok);
   ok.focus({preventScroll: true});
 });
-$('[data-again]').addEventListener('click', () => { f1.reset(); f2.reset(); updateGuests(2); date.value = today; if (now.getHours() >= 20) f1.elements.date.value = 'tomorrow'; sync(); show(f1); });
+$('[data-again]').addEventListener('click', () => { f1.reset(); f2.reset(); date.value = today; if (now.getHours() >= 20) f1.elements.date.value = 'tomorrow'; sync(); show(f1); });
 const bt = $('.bar-toggle'), bb = $('#bar-body');
 const setBooking = open => {
   bt.setAttribute('aria-expanded', open);
@@ -1413,6 +926,30 @@ const setBooking = open => {
 bt.addEventListener('click', () => setBooking(bt.getAttribute('aria-expanded') !== 'true'));
 $$('[data-book]').forEach(a => a.addEventListener('click', () => setBooking(true)));
 </script>
-<script src="motion.js"></script>
+<script>
+{
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const pointer = matchMedia('(hover: hover) and (pointer: fine)');
+  for (const pill of document.querySelectorAll('.pill:has(.pill-arrow)')) {
+    let bounds;
+    pill.addEventListener('pointerenter', () => { bounds = pill.getBoundingClientRect(); });
+    pill.addEventListener('pointermove', event => {
+      if (motion.matches || !pointer.matches || event.pointerType !== 'mouse' || !bounds) return;
+      const x = event.clientX - bounds.left - bounds.width / 2;
+      const y = event.clientY - bounds.top - bounds.height / 2;
+      const distance = Math.hypot(x, y);
+      const factor = Math.min(.12, 6 / (distance || 1));
+      pill.style.setProperty('--magnet-x', x * factor + 'px');
+      pill.style.setProperty('--magnet-y', y * factor + 'px');
+    });
+    pill.addEventListener('pointerleave', () => {
+      bounds = undefined;
+      pill.style.removeProperty('--magnet-x');
+      pill.style.removeProperty('--magnet-y');
+    });
+  }
+
+}
+</script>
 </body>
 </html>
